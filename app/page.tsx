@@ -10,7 +10,7 @@ export default function Home() {
       </h1>
 
       <p className="mt-6 max-w-lg text-lg text-zinc-400">
-        Your application is running. Built with Next.js and deployed with Lift.
+        Your application is running. Built with Next.js and deployed with Lift.v1
       </p>
     </main>
   );
