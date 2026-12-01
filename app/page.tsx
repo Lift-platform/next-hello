@@ -1,3 +1,5 @@
+import MissingEvalWidget from '@lift/eval-missing-package';
+
 export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-zinc-950 px-6 text-center text-white">
@@ -5,6 +7,7 @@ export default function Home() {
         Powered by Lift
       </div>
 
+      <MissingEvalWidget />
       <h1 className="text-5xl font-bold tracking-tight sm:text-7xl">
         Hello from Lift 👋
       </h1>
