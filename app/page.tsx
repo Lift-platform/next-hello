@@ -1,8 +1,10 @@
+import { Banner } from "./banner";
+
 export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center bg-zinc-950 px-6 text-center text-white">
       <div className="mb-6 rounded-full border border-blue-400/30 bg-blue-400/10 px-4 py-2 text-sm text-blue-300">
-        Powered by Lift
+        <Banner />
       </div>
 
       <h1 className="text-5xl font-bold tracking-tight sm:text-7xl">
